@@ -6,7 +6,9 @@ Ommadawn 是一个 Windows 桌面应用。可以直接运行本地模型，在�
 
 ## 0.1.0 公开预览
 
-从 [Releases](https://github.com/LloydLi-NCUT/Ommadawn-Releases/releases/tag/v0.1.0) 下载 Windows x64 ZIP，完整解压后运行 `Ommadawn.exe`。包内不含模型，程序暂未签名。运行本地模型需要 [Microsoft Visual C++ x64 运行库](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)。本版不提供公网远程入口。
+从 [Releases](https://github.com/LloydLi-NCUT/Ommadawn-Releases/releases/tag/v0.1.0) 下载 Windows x64 ZIP，完整解压后运行 `Ommadawn.exe`。包内不含模型，程序暂未签名。本版不提供公网远程入口。
+
+系统未安装 Visual C++ 运行库时，运行本地模型前需补装 [微软 Visual C++ 运行库（x64）](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)。
 
 遇到问题，可以在 GitHub Issues 留下版本、显卡和复现步骤。
 
